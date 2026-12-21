@@ -268,8 +268,10 @@ and [NO_CLAUDE_LICENSE.txt](NO_CLAUDE_LICENSE.txt). Here "NC" means
 
 Third-party components retain their original licenses and notices.
 Permissions already granted for earlier releases are not revoked.
-The MCD-2.6M source images retain their source-specific CC0, CC BY, and
-CC BY-SA licenses; see [DATA_LICENSE.md](DATA_LICENSE.md) and the
+The existing UTOKYO images in MCD-2.6M are now offered under MITNC-1.0
+(No Claude); HUST/NJAU, SGxP, and GWFSS retain their original CC licenses.
+Previously granted CC BY 4.0 permissions for UTOKYO remain valid.
+See [DATA_LICENSE.md](DATA_LICENSE.md) and the
 [dataset card](https://huggingface.co/datasets/XIANG-Shuai/MCD-2.6m#licensing).
 
 ## Citation
