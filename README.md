@@ -258,22 +258,6 @@ python visiualize_depth.py
 - Place input images in `visualization/depth/input/`.
 - Colorized depth maps (rainbow colormap) are saved to `visualization/depth/output/{model_name}/`.
 
-## License
-
-First-party SPROUT material is offered under **Apache-2.0 with a No Claude
-addendum**, a custom source-available license. Both the Apache terms and
-the addendum apply; this is not a choice between licenses. See [LICENSE](LICENSE)
-and [NO_CLAUDE_LICENSE.txt](NO_CLAUDE_LICENSE.txt). Here "NC" means
-**No Claude**, not "NonCommercial".
-
-Third-party components retain their original licenses and notices.
-Permissions already granted for earlier releases are not revoked.
-The existing UTOKYO images in MCD-2.6M are now offered under MITNC-1.0
-(No Claude); HUST/NJAU, SGxP, and GWFSS retain their original CC licenses.
-Previously granted CC BY 4.0 permissions for UTOKYO remain valid.
-See [DATA_LICENSE.md](DATA_LICENSE.md) and the
-[dataset card](https://huggingface.co/datasets/XIANG-Shuai/MCD-2.6m#licensing).
-
 ## Citation
 
 Cite SPROUT when using the models, code, or MCD-2.6M dataset:
