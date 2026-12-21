@@ -1,3 +1,114 @@
+Apache License 2.0 + NO CLAUDE License (Apache-2.0-NC)
+SPDX-License-Identifier: LicenseRef-Apache-2.0-No-Claude
+
+Copyright (c) 2026 UTokyo Field Phenomics Lab / SPROUT Authors
+
+========================================================================
+PART I — SCOPE AND NO CLAUDE EXCLUSION (MODELED ON MITNC-1.0)
+========================================================================
+
+SCOPE OF LICENSE GRANT.
+This license governs all first-party SPROUT source code, scripts,
+configurations, documentation, benchmarks, and released pretrained model
+weights authored by the SPROUT authors (collectively, the "Work").
+
+Subject to the conditions and exclusions in this Part I, permission is
+granted to any person or entity — EXCEPT any Excluded Party defined
+below — under the terms of the Apache License, Version 2.0 (reproduced
+in full in Part II below).
+
+CLASSIFICATION NOTICE.
+Because this license incorporates the Excluded Party restriction below
+(modeled on MITNC-1.0, https://github.com/the-shop/mitnc), it is a
+custom source-available license (`LicenseRef-Apache-2.0-No-Claude`) and
+is not a standard OSI-approved Apache License 2.0.
+
+THIRD-PARTY COMPONENTS.
+Unmodified third-party or upstream code included or adapted in this
+repository (including files bearing upstream copyright or license
+notices such as `sprout/DITmodel_cls.py` and `utils/lovasz_loss.py`)
+remains subject to its respective original upstream license and
+copyright notices. Nothing in this license purports to relicense
+unmodified third-party code or strip upstream notices.
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this notice, and Section 2 (NO CLAUDE
+   EXCLUSION AND RESERVATION OF RIGHTS) shall be included in all copies
+   or substantial portions of the Work. Any redistribution, sublicense,
+   or derivative work (including trained weights, datasets, or benchmarks
+   derived from the Work) must remain subject to Section 2. Any purported
+   license or sublicense to an Excluded Party is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
+
+3. PRECEDENCE.
+   In the event of any conflict between Part I and Part II (Apache
+   License, Version 2.0), Part I controls with respect to any Excluded
+   Party, and no provision of Part II grants any license, patent grant,
+   or right of any kind to an Excluded Party. For all non-Excluded
+   licensees, Part II applies in full subject to Section 1 (Notice and
+   Flow-Down) and Section 2(c) (No Pass-Through).
+
+========================================================================
+PART II — BASE LICENSE TERMS: APACHE LICENSE, VERSION 2.0
+========================================================================
+
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/

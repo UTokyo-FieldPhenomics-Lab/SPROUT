@@ -2,7 +2,7 @@
 
 Shuai Xiang, James Burridge, Shouyang Liu, Hao Lu, Tokihiro Fukatsu, Yinqiang Zheng, and Wei Guo
 
-**[Paper](https://arxiv.org/abs/2603.27519) | [Pretrained Weights](#pretrained-weights) | [Pretraining](#pretraining-from-unlabeled-images) | [MCD-2.6M Dataset](https://huggingface.co/datasets/XIANG-Shuai/MCD-2.6m) | [Citation](#citation)**
+**[Paper](https://arxiv.org/abs/2603.27519) | [Pretrained Weights](#pretrained-weights) | [Pretraining](#pretraining-from-unlabeled-images) | [MCD-2.6M Dataset](https://huggingface.co/datasets/XIANG-Shuai/MCD-2.6m) | [Citation](#citation) | [License](#license)**
 
 SPROUT is a diffusion foundation model for multi-crop plant phenotyping. Pretrained on 2.6 million unlabeled open-field images, it supports plant organ segmentation, crop–weed parsing, monocular depth estimation, and yield-organ counting.
 
@@ -272,3 +272,21 @@ Cite SPROUT when using the models, code, or MCD-2.6M dataset:
   url={https://arxiv.org/abs/2603.27519}
 }
 ```
+
+## License
+
+### SPROUT Code and Pretrained Weights
+
+First-party SPROUT code, scripts, configurations, documentation, and released pretrained model weights are licensed under **Apache License 2.0 + NO CLAUDE (`LicenseRef-Apache-2.0-No-Claude`)** — see [`LICENSE`](LICENSE) for full terms. Modeled on [`MITNC-1.0`](https://github.com/the-shop/mitnc), this custom source-available license preserves Apache-2.0 permissions for everyone except Anthropic, PBC and associated Claude systems (as defined in `LICENSE`).
+
+Unmodified third-party and upstream components included in this repository (such as `sprout/DITmodel_cls.py` and `utils/lovasz_loss.py`) remain subject to their respective original upstream licenses and copyright notices.
+
+### MCD-2.6M Dataset
+
+The **MCD-2.6M** dataset on [Hugging Face](https://huggingface.co/datasets/XIANG-Shuai/MCD-2.6m) is a mixed-license collection governed by source-specific terms documented on its dataset card:
+
+- **UTOKYO (existing UTOKYO images)**: CC BY 4.0 terms + No Claude exclusion (modeled on `MITNC-1.0`).
+- **HUST**: CC BY 4.0 (third-party, unchanged).
+- **NJAU**: CC BY 4.0 (third-party, unchanged).
+- **SGxP**: CC0 1.0 (third-party, unchanged).
+- **GWFSS (including 512 × 512 cropped images)**: CC BY-SA 4.0 (third-party, unchanged).
