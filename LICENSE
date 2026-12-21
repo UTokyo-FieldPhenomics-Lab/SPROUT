@@ -1,3 +1,15 @@
+SPROUT: Apache License 2.0 with No Claude Addendum
+SPDX-License-Identifier: LicenseRef-Apache-2.0-No-Claude
+
+For first-party material, the Apache terms below apply together with
+NO_CLAUDE_LICENSE.txt, which is incorporated by reference as an additional
+condition of this distribution's license grant. These are cumulative
+terms, not alternative license grants. Third-party material retains its
+original license. Previously granted permissions are not revoked.
+See DATA_LICENSE.md for the dataset's separate source-specific terms.
+
+The original Apache License 2.0 text is preserved below.
+
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
